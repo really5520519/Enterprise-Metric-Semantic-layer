@@ -13,8 +13,11 @@
 [![Architecture](https://img.shields.io/badge/Architecture-Progressive_Federation-purple?style=flat-square)](#three-tier-federation-architecture)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
-*Every enterprise has metrics. Almost none have a metric system.*
-*每个企业都有指标，但几乎没有企业拥有指标体系。*
+*Every enterprise has metrics.Almost none are ready for AI to consume.*
+*每个企业都有指标，但几乎没有一个能让 AI 放心调用*
+
+
+EMSL is the contract between your data platforms and every agent that reads your numbers.
 
 ---
 
