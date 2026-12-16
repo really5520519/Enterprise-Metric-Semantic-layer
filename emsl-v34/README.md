@@ -1,4 +1,4 @@
-# Enterprise Semantic Metrics Layer (ESML) v3.3
+# Enterprise Semantic Metrics Layer (ESML) v3.4
 
 > A semantic interchange protocol for enterprise metrics — dependency-ordered layers, progressive federation, adaptive governance.
 
